@@ -2,7 +2,7 @@
 title: "Decreasing the Barrier to Entry for an Open-Source Full-Stack Web Development"
 status: Published
 date: "2021-01-01"
-venue: "Proceedings of the Conference on Information Systems Applied Research (ISCAP), Vol. 14, Paper 5540, Washington, DC"
+venue: "Proceedings of the Conference on Information Systems Applied Research (CONISAR), Vol. 14, Paper 5540, Washington, DC"
 authors:
   - Clark Ngo
   - Jin Chang
@@ -19,7 +19,7 @@ bibtex: |
   @inproceedings{ngo2021barrier,
     title     = {Decreasing the Barrier to Entry for an Open-Source Full-Stack Web Development},
     author    = {Ngo, Clark and Chang, Jin and Chung, Sam},
-    booktitle = {Proceedings of the Conference on Information Systems Applied Research (ISCAP)},
+    booktitle = {Proceedings of the Conference on Information Systems Applied Research (CONISAR)},
     volume    = {14},
     number    = {5540},
     address   = {Washington, DC},
@@ -48,7 +48,7 @@ abstract: >
 ## Notes
 
 Published in the 2021 Proceedings of the Conference on Information
-Systems Applied Research (ISCAP), Washington, DC, ISSN 2167-1508.
+Systems Applied Research (CONISAR), Washington, DC, ISSN 2167-1508.
 
 Condensed from the full [capstone report](/archive/2020-fullstack-documentation-capstone),
 which includes the complete UML models and raw survey results. Code:
