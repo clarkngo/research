@@ -60,6 +60,10 @@ Seattle. Completed December 2026.
 - Source repo: [github.com/clarkngo/agentic-fraud-miner](https://github.com/clarkngo/agentic-fraud-miner)
 - Slides: [HTML deck](https://clarkngo.github.io/agentic-fraud-miner/slides.html) and the [final presentation (PPTX)](https://github.com/clarkngo/agentic-fraud-miner/blob/main/paper/DS520%20TP04%20ClarkNgo%20BhargaviUdari%20MrunaliVaidya%20YashasreeDuggiempudi.pptx), which includes a code and demo walkthrough video
 
+Video:
+
+- [Narrated walkthrough](https://clarkngo.github.io/agentic-fraud-miner/assets/video/agentic-fraud-mining-walkthrough.mp4) (3 min): the code (features, detectors, the agent's tools, pseudonymization and investigation loop), a benchmark run, one live agent audit, and the interactive dashboard
+
 Roles: Clark Ngo designed and built the prototype, ran the
 experiments, and wrote the Introduction, Background, and Conclusion;
 Bhargavi Udari wrote the Methodology; Mrunali Manohar Vaidya wrote the
